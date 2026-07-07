@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Jua&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Gowun Dodum", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-jua: "Jua", sans-serif;
+  --color-vibrant-yellow: #FFD93D;
+  --color-vibrant-orange: #FF8B13;
+  --color-vibrant-green: #6BCB77;
+  --color-vibrant-charcoal: #4A4A4A;
+  --color-vibrant-bg: #FFFBEB;
+}
+
+/* Custom animations and scrollbar styling */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-vibrant-bg);
+  overflow-x: hidden;
+}
+
+/* Custom scrollbars for friendly look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

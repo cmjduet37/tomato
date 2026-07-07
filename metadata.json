@@ -1,0 +1,6 @@
+{
+  "name": "텃밭 보물 건강 음료 주문판",
+  "description": "유치원 아이들이 태블릿으로 직접 가꾼 텃밭 보물로 만든 건강 음료(블루베리 스무디, 토마토 주스)를 주문하고, 배달 놀이를 할 수 있는 스마트 메뉴판과 주방용 주문 확인판",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
